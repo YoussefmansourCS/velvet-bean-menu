@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Velvet Bean - Artisan Coffee & Handcrafted Delights. Browse our premium coffee, drinks, desserts, and sandwiches menu.">
+  <meta name="theme-color" content="#2B1B17">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Velvet Bean | Artisan Coffee Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#menu" class="skip-link">Skip to menu</a>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Velvet Bean Home">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+          <line x1="6" y1="1" x2="6" y2="4"/>
+          <line x1="10" y1="1" x2="10" y2="4"/>
+          <line x1="14" y1="1" x2="14" y2="4"/>
+        </svg>
+        <span class="nav-logo-text">Velvet Bean</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#menu" class="nav-link" role="menuitem">Menu</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero" role="banner">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-bg-gradient"></div>
+      <div class="hero-bg-pattern"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Est. 2019</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Velvet Bean</span>
+      </h1>
+      <p class="hero-slogan">Where Every Cup Tells a Story</p>
+      <p class="hero-tagline">Artisan Coffee & Handcrafted Delights</p>
+      <a href="#menu" class="hero-cta">
+        <span>Explore Our Menu</span>
+        <svg class="hero-cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="hero-scroll-mouse">
+        <div class="hero-scroll-wheel"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Categories Section -->
+  <section class="categories" id="categories" aria-labelledby="categories-heading">
+    <div class="container">
+      <h2 id="categories-heading" class="section-title">Our Selections</h2>
+      <p class="section-subtitle">Curated with passion, served with care</p>
+      <div class="categories-grid" id="categoriesGrid" role="tablist" aria-label="Menu categories">
+        <!-- Categories injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu" aria-labelledby="menu-heading">
+    <div class="container">
+      <div class="menu-header">
+        <h2 id="menu-heading" class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Handcrafted with the finest ingredients</p>
+      </div>
+      <div class="menu-filters" id="menuFilters" role="tablist" aria-label="Filter menu by category">
+        <button class="menu-filter active" data-category="all" role="tab" aria-selected="true" aria-controls="menuGrid">
+          All Items
+        </button>
+        <!-- Filter buttons injected by JS -->
+      </div>
+      <div class="menu-grid" id="menuGrid" role="tabpanel">
+        <!-- Menu items injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="about-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=1000&fit=crop&q=80" 
+                 alt="Warm interior of Velvet Bean cafe with wooden tables and soft ambient lighting" 
+                 loading="lazy" width="800" height="1000">
+            <div class="about-image-frame" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="about-label">Our Story</span>
+          <h2 id="about-heading" class="about-title">Crafted with Passion,<br>Brewed with Love</h2>
+          <div class="about-body">
+            <p>Since 2019, Velvet Bean has been a sanctuary for coffee lovers and food enthusiasts alike. Nestled in the heart of Coffee District, our cafe is where single-origin beans meet artisanal baking, and where every visit feels like coming home.</p>
+            <p>We source our coffee beans directly from sustainable farms across Ethiopia, Colombia, and Guatemala. Our pastries are baked fresh each morning, and our sandwiches are assembled with locally sourced, seasonal ingredients.</p>
+            <p>Whether you're here for a quiet morning espresso, a leisurely brunch, or an afternoon pick-me-up, we pour our heart into every cup and every plate.</p>
+          </div>
+          <div class="about-stats">
+            <div class="about-stat">
+              <span class="about-stat-number">7+</span>
+              <span class="about-stat-label">Years of<br>Excellence</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-number">12</span>
+              <span class="about-stat-label">Single-Origin<br>Beans</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-number">100%</span>
+              <span class="about-stat-label">Locally<br>Sourced</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-header">
+        <h2 id="contact-heading" class="section-title">Visit Us</h2>
+        <p class="section-subtitle">We'd love to see you</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Location</h3>
+          <p class="contact-card-text">42 Brew Avenue<br>Coffee District, NY 10001</p>
+          <a href="https://maps.google.com/?q=42+Brew+Avenue+NY+10001" class="contact-card-link" target="_blank" rel="noopener noreferrer">
+            Get Directions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-card-link-icon">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Phone</h3>
+          <p class="contact-card-text">+1 (555) 234-5678</p>
+          <a href="tel:+15552345678" class="contact-card-link">
+            Call Now
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-card-link-icon">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Hours</h3>
+          <div class="contact-card-hours" id="contactHours">
+            <!-- Hours injected by JS -->
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Email</h3>
+          <p class="contact-card-text">hello@velvetbean.cafe</p>
+          <a href="mailto:hello@velvetbean.cafe" class="contact-card-link">
+            Send Email
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-card-link-icon">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+              <line x1="6" y1="1" x2="6" y2="4"/>
+              <line x1="10" y1="1" x2="10" y2="4"/>
+              <line x1="14" y1="1" x2="14" y2="4"/>
+            </svg>
+            <span>Velvet Bean</span>
+          </div>
+          <p class="footer-tagline">Artisan Coffee & Handcrafted Delights</p>
+          <p class="footer-address">42 Brew Avenue, Coffee District, NY 10001</p>
+        </div>
+        <div class="footer-links">
+          <h3 class="footer-links-title">Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3 class="footer-links-title">Follow Us</h3>
+          <div class="footer-social-links">
+            <a href="https://instagram.com/velvetbean" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com/VelvetBeanCafe" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear">2026</span> Velvet Bean. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
